@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Projects | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo">YourName.dev</div>
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="button ghost" href="#contact">Let’s talk</a>
+      </nav>
+      <div class="hero-content">
+        <p class="eyebrow">Designer • Developer • Maker</p>
+        <h1>Publish your personal projects with a site that feels like you.</h1>
+        <p class="subtitle">
+          A living portfolio to showcase experiments, production launches, and the craft behind
+          each build.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore projects</a>
+          <a class="button secondary" href="#contact">Collaborate</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <strong>12+</strong>
+            <span>Shipped builds</span>
+          </div>
+          <div>
+            <strong>4</strong>
+            <span>Active experiments</span>
+          </div>
+          <div>
+            <strong>8</strong>
+            <span>Open-source repos</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="projects" class="section">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Featured work</p>
+            <h2>Personal projects, documented.</h2>
+            <p class="section-subtitle">
+              Each project includes the story, the stack, and the next iteration on the roadmap.
+            </p>
+          </div>
+          <a class="button ghost" href="#">View all</a>
+        </div>
+        <div class="project-grid">
+          <article class="card">
+            <span class="tag">Live</span>
+            <h3>Atlas Habit Tracker</h3>
+            <p>
+              A minimalist habit tracker with daily check-ins, data visualizations, and a calm
+              morning ritual experience.
+            </p>
+            <ul>
+              <li>Stack: React, Supabase, D3</li>
+              <li>Role: Product, Design, Engineering</li>
+              <li>Status: Shipping new mobile view</li>
+            </ul>
+            <a class="text-link" href="#">Read case study →</a>
+          </article>
+
+          <article class="card">
+            <span class="tag">In progress</span>
+            <h3>Studio Notes</h3>
+            <p>
+              A writing space for design retrospectives and lessons learned, built for consistency
+              and quick publishing.
+            </p>
+            <ul>
+              <li>Stack: Next.js, MDX, Vercel</li>
+              <li>Role: Editor, Designer, Developer</li>
+              <li>Status: Drafting launch essays</li>
+            </ul>
+            <a class="text-link" href="#">Preview draft →</a>
+          </article>
+
+          <article class="card">
+            <span class="tag">Prototype</span>
+            <h3>Signal Planner</h3>
+            <p>
+              An adaptive roadmap that scores ideas by impact and effort, with weekly focus
+              reminders.
+            </p>
+            <ul>
+              <li>Stack: Figma, Webflow, Airtable</li>
+              <li>Role: Research, Product Strategy</li>
+              <li>Status: Running user interviews</li>
+            </ul>
+            <a class="text-link" href="#">See prototype →</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section alt">
+        <div class="about">
+          <div>
+            <p class="eyebrow">About the maker</p>
+            <h2>Building with intention and curiosity.</h2>
+            <p>
+              I’m a multidisciplinary builder who ships thoughtful digital products. This space is
+              where I document the process, share the outcomes, and connect with collaborators who
+              love craft.
+            </p>
+            <div class="about-highlights">
+              <div>
+                <h4>Focus</h4>
+                <p>Design systems, data storytelling, and gentle UX.</p>
+              </div>
+              <div>
+                <h4>Currently</h4>
+                <p>Exploring AI-powered workflow helpers.</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-card">
+            <h3>Project updates</h3>
+            <p>Get the latest launches, notes, and prototypes.</p>
+            <form>
+              <label for="email">Email address</label>
+              <div class="input-group">
+                <input id="email" type="email" placeholder="you@example.com" />
+                <button type="button" class="button primary">Subscribe</button>
+              </div>
+            </form>
+            <p class="helper-text">No spam. Unsubscribe anytime.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="contact">
+          <div>
+            <p class="eyebrow">Work together</p>
+            <h2>Let’s build something meaningful.</h2>
+            <p>
+              I’m open to collaborations, speaking, and product consulting. Share a few details,
+              and I’ll get back to you soon.
+            </p>
+          </div>
+          <div class="contact-card">
+            <div>
+              <h4>Email</h4>
+              <p>hello@yourname.dev</p>
+            </div>
+            <div>
+              <h4>Elsewhere</h4>
+              <p>GitHub · Dribbble · LinkedIn</p>
+            </div>
+            <a class="button primary" href="mailto:hello@yourname.dev">Send a message</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2024 Your Name. Built with care and curiosity.</p>
+    </footer>
+  </body>
+</html>
